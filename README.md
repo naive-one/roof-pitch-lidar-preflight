@@ -35,6 +35,9 @@ node bin/cli.mjs bom --area 2200 --pitch 6 --complexity hip --eave 130 --rake 50
 - **One-Time Pricing (No Subscriptions)**: [Roof Measurement Tool Pricing](https://roofmeasurementtool.com/pricing)
 - **GitHub Pages Docs**: [naive-one.github.io/roof-pitch-lidar-preflight](https://naive-one.github.io/roof-pitch-lidar-preflight/)
 - **Read the Docs Mirror**: [roof-pitch-lidar-preflight.readthedocs.io](https://roof-pitch-lidar-preflight.readthedocs.io/en/latest/)
+- **Engineering Blog (Blogger)**: [How USGS 3DEP LiDAR & EPSG:3857 Scale Math Measure Roof Pitch Accurately Online](https://roofmeasurementtool.blogspot.com/2026/12/how-usgs-3dep-lidar-epsg3857-scale-math.html)
+- **Product Profile (Indie Hackers)**: [Roof Measurement Tool on Indie Hackers](https://www.indiehackers.com/product/roof-measurement-tool)
+- **Developer Launch (DevHunt)**: [Roof Measurement Tool on DevHunt](https://devhunt.org/tool/roof-measurement-tool)
 - **Engineering Cheat Sheet**: [US Satellite & USGS 3DEP LiDAR Reference (Telegraph)](https://telegra.ph/US-Satellite--USGS-3DEP-LiDAR-Roof-Measurement-Reference-Pitch-Math-Scale-Correction--BOM-12-25)
 
 ## License
