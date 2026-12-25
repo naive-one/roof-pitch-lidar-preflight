@@ -1,0 +1,31 @@
+{
+  "name": "roof-pitch-lidar-preflight",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and stdio MCP server for USGS 3DEP LiDAR roof pitch fitting (EPSG:3857 cos(lat) correction), pitch multipliers, contractor material BOMs, and AutoCAD R12 DXF takeoff preflight.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://roofmeasurementtool.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/naive-one/roof-pitch-lidar-preflight.git"
+  },
+  "bin": {
+    "roof-preflight": "./bin/cli.mjs",
+    "roof-preflight-mcp": "./bin/mcp-server.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/preflight.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "roof-measurement",
+    "roof-pitch",
+    "usgs-lidar",
+    "3dep",
+    "roofing-bom",
+    "dxf",
+    "mcp-server"
+  ]
+}

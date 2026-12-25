@@ -1,0 +1,9 @@
+site_name: Roof Pitch & LiDAR Preflight
+site_description: EPSG:3857 cos(lat) LiDAR roof pitch fitting, roof area multiplier math, contractor material BOM formulas, and AutoCAD R12 DXF takeoff preflight.
+site_url: https://roof-pitch-lidar-preflight.readthedocs.io/
+repo_url: https://github.com/naive-one/roof-pitch-lidar-preflight
+nav:
+  - Overview: index.md
+  - LiDAR Pitch & Scale Math: lidar-pitch-math.md
+  - Material BOM & DXF Checks: bom-and-dxf.md
+  - MCP Server & CLI: mcp-server.md
