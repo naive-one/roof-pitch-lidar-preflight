@@ -42,6 +42,7 @@ node bin/cli.mjs bom --area 2200 --pitch 6 --complexity hip --eave 130 --rake 50
 
 - **MCP Servers Directory (mcpservers.org)**: [Roof Pitch & LiDAR Preflight on mcpservers.org](https://mcpservers.org/servers/naive-one/roof-pitch-lidar-preflight)
 - **Glama MCP Directory**: [Roof Pitch & LiDAR Preflight on Glama](https://glama.ai/mcp/servers/naive-one/roof-pitch-lidar-preflight)
+- **Engineering Field Math (Mataroa)**: [US Roof Takeoff Field Math: EPSG:3857 Scale Correction, Standing Seam Metal Panels & 1/4:12 Flat Roof Drainage](https://roofmeasurementtool.mataroa.blog/blog/us-roof-takeoff-field-math-epsg3857-scale-correction-standing-seam-metal-panels-and-1412-flat-roof-drainage/)
 
 ## License
 
