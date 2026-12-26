@@ -40,7 +40,8 @@ node bin/cli.mjs bom --area 2200 --pitch 6 --complexity hip --eave 130 --rake 50
 - **Developer Launch (DevHunt)**: [Roof Measurement Tool on DevHunt](https://devhunt.org/tool/roof-measurement-tool)
 - **Engineering Cheat Sheet**: [US Satellite & USGS 3DEP LiDAR Reference (Telegraph)](https://telegra.ph/US-Satellite--USGS-3DEP-LiDAR-Roof-Measurement-Reference-Pitch-Math-Scale-Correction--BOM-12-25)
 
-- **Glama MCP Directory**: https://glama.ai/mcp/servers/naive-one/roof-pitch-lidar-preflight
+- **MCP Servers Directory (mcpservers.org)**: [Roof Pitch & LiDAR Preflight on mcpservers.org](https://mcpservers.org/servers/naive-one/roof-pitch-lidar-preflight)
+- **Glama MCP Directory**: [Roof Pitch & LiDAR Preflight on Glama](https://glama.ai/mcp/servers/naive-one/roof-pitch-lidar-preflight)
 
 ## License
 
