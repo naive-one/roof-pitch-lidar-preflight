@@ -1,5 +1,7 @@
 # roof-pitch-lidar-preflight
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-naive-one-roof-pitch-lidar-preflight-5ebe1a11/badge.svg)](https://www.tensorblock.co/mcp/servers/github-naive-one-roof-pitch-lidar-preflight-5ebe1a11)
+
 Zero-dependency Node.js CLI and stdio **MCP Server** for verifying **USGS 3DEP LiDAR roof pitch fitting** (`EPSG:3857` `cos(latitude)` scale correction), **roof pitch multipliers**, **contractor material BOMs**, and **AutoCAD R12 DXF** roof takeoff files.
 
 Companion open-source utility for **[Roof Measurement Tool](https://roofmeasurementtool.com/)** (`roofmeasurementtool.com`) — a US satellite roof measurement and USGS 3DEP LiDAR takeoff workbench with zero-subscription white-label contractor reports.
